@@ -1,4 +1,6 @@
-# Welcome to the ConstructOfUniverse wiki!
+# Welcome to the Construct Of Universe wiki!
+
+# Learn Faster with the Feynman Technique 
 
 # Step 1:
 Write the name of the concept at the top of a blank piece of paper.
