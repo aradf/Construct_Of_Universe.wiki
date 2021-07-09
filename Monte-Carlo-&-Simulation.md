@@ -52,6 +52,10 @@
 
 [Python Documents](https://docs.python.org/3.6/tutorial/index.html)
 
+[Python SciPy Tutorial](https://www.youtube.com/watch?v=jmX4FOUEfgU)
+
+[Python NumPy Tutorial](https://www.youtube.com/watch?app=desktop&v=DcfYgePyedM)
+
 [Visit Users Documents](http://www.visitusers.org/index.php?title=User_Documentation)
 
 [UWM Slack](https://uw-ne.slack.com/messages/general/)
