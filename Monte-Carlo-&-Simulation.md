@@ -56,7 +56,9 @@
 
 [Python NumPy Tutorial](https://www.youtube.com/watch?app=desktop&v=DcfYgePyedM)
 
-[Tkinter Course - Graphic User Interfaces Python](https://www.youtube.com/watch?v=YXPyB4XeYLA)
+[Python GUI - Tkinter Course](https://www.youtube.com/watch?v=YXPyB4XeYLA)
+
+[Python data types](https://www.youtube.com/watch?v=R-HLU9Fl5ug)
 
 [Visit Users Documents](http://www.visitusers.org/index.php?title=User_Documentation)
 
