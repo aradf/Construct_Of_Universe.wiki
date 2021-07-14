@@ -62,6 +62,8 @@
 
 [Python Matplotlib Tutorial](https://www.youtube.com/watch?v=cTJBJH8hacc)
 
+[Ten Minute Sand Timer](https://www.youtube.com/watch?v=HOTe7otEIH4)
+
 [Visit Users Documents](http://www.visitusers.org/index.php?title=User_Documentation)
 
 [UWM Slack](https://uw-ne.slack.com/messages/general/)
