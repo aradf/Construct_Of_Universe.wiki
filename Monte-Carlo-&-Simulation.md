@@ -40,6 +40,8 @@
 
 [Docker Link](https://flukadocker.github.io/F4D/)
 
+[Fluka's Training](http://www.fluka.org/fluka.php?id=course&sub=program&navig=2&which=demokritos2009)
+
 ------------------------------------------------------------
 
 [LANL Government](https://laws.lanl.gov/vhosts/mcnp.lanl.gov/pdf_files/)
@@ -48,10 +50,7 @@
 
 [INTERACTIONS OF IONS WITH MATTER](http://www.srim.org/)
 
-[Visit Users](https://www.visitusers.org/index.php?title=VisIt-tutorial-basics)
-
 [LANL Simulation](https://wci.llnl.gov/simulation/computer-codes/visit)
 
 [VTK File characteristics](http://homework.uoregon.edu/pub/class/sciprog/vtk.html)
 
-[Fluka's Training](http://www.fluka.org/fluka.php?id=course&sub=program&navig=2&which=demokritos2009)
