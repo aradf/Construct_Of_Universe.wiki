@@ -60,6 +60,8 @@
 
 [Python data types](https://www.youtube.com/watch?v=R-HLU9Fl5ug)
 
+[Python Matplotlib Tutorial](https://www.youtube.com/watch?v=cTJBJH8hacc)
+
 [Visit Users Documents](http://www.visitusers.org/index.php?title=User_Documentation)
 
 [UWM Slack](https://uw-ne.slack.com/messages/general/)
