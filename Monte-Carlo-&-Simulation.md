@@ -48,10 +48,6 @@
 
 [INTERACTIONS OF IONS WITH MATTER](http://www.srim.org/)
 
-[Visit Users Documents](http://www.visitusers.org/index.php?title=User_Documentation)
-
-[UWM Slack](https://uw-ne.slack.com/messages/general/)
-
 [Visit Users](https://www.visitusers.org/index.php?title=VisIt-tutorial-basics)
 
 [LANL Simulation](https://wci.llnl.gov/simulation/computer-codes/visit)
