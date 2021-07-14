@@ -56,6 +56,8 @@
 
 [Python NumPy Tutorial](https://www.youtube.com/watch?app=desktop&v=DcfYgePyedM)
 
+[Tkinter Course - Graphic User Interfaces Python](https://www.youtube.com/watch?v=YXPyB4XeYLA)
+
 [Visit Users Documents](http://www.visitusers.org/index.php?title=User_Documentation)
 
 [UWM Slack](https://uw-ne.slack.com/messages/general/)
