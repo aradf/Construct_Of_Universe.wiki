@@ -46,9 +46,9 @@
 
 [MIT OCW Training](https://www.youtube.com/playlist?list=PLMuHz_2iOenD7tCTbdU2v9mmLusD_KMbY)
 
-[Python Training](https://docs.python.org/2/tutorial/classes.html)
-
 [INTERACTIONS OF IONS WITH MATTER](http://www.srim.org/)
+
+[Python Training](https://docs.python.org/2/tutorial/classes.html)
 
 [Python Documents](https://docs.python.org/3.6/tutorial/index.html)
 
