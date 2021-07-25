@@ -12,5 +12,7 @@
 
 [Python Matplotlib Tutorial](https://www.youtube.com/watch?v=cTJBJH8hacc)
 
+[Python Statistics](https://www.youtube.com/watch?v=TYlWj4JuA7w&list=PLlz0muypSBNZXEDDy7RftBdIJNHEN0t1a&index=1)
+
 [Ten Minute Sand Timer](https://www.youtube.com/watch?v=HOTe7otEIH4)
 
