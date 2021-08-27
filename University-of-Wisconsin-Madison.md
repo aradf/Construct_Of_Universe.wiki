@@ -27,3 +27,5 @@
 [University of Wisconsin-Madison Email Login](https://wiscmail.wisc.edu)
 
 [University of Wisconsin-Madison Alumni Email Login](https://mail.google.com/mail/#inbox)
+
+[Fast Reactor Training](https://www.nrc.gov/docs/ML1914/ML19148A745.html)
