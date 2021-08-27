@@ -16,3 +16,4 @@
 
 [Ten Minute Sand Timer](https://www.youtube.com/watch?v=HOTe7otEIH4)
 
+[Python training](https://www.learnpython.org/en/)
