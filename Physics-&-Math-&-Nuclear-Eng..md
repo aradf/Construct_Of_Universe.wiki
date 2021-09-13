@@ -25,3 +25,5 @@
 [Numerical Analysis Eng.](https://www.youtube.com/watch?v=d2hJ_sbd0Vg&list=PLLYQF5WvJdJWIfJ1UFYA2DvM4VT2Ef_86)
 
 [Log likely-hood](https://www.youtube.com/watch?v=BFHGIE-nwME)
+
+[Wilks law](https://www.youtube.com/watch?v=Tn5y2i_MqQ8)
