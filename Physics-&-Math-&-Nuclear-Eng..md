@@ -23,3 +23,5 @@
 [Numerical Linear Algebra Solves Differential Equation](https://www.youtube.com/watch?v=8dXSm-Uo7cU&t=2685s)
 
 [Numerical Analysis Eng.](https://www.youtube.com/watch?v=d2hJ_sbd0Vg&list=PLLYQF5WvJdJWIfJ1UFYA2DvM4VT2Ef_86)
+
+[Log likely-hood](https://www.youtube.com/watch?v=BFHGIE-nwME)
