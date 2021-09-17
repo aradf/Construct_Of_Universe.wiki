@@ -16,5 +16,7 @@
 
 [Ten Minute Sand Timer](https://www.youtube.com/watch?v=HOTe7otEIH4)
 
+[Install opencv c++ Ubuntu](https://www.youtube.com/watch?v=6pABIQl1ZP0)
+
 [Object Detection Python](https://www.youtube.com/watch?v=RFqvTmEFtOE)
 [Python training](https://www.learnpython.org/en/)
