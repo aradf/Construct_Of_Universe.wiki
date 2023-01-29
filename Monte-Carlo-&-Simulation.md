@@ -4,8 +4,6 @@
 
 [Geant4 training](https://www.youtube.com/watch?v=Lxb4WZyKeCE&list=PLLybgCU6QCGWgzNYOV0SKen9vqg4KXeVL&index=8)
 
-[standford slac](http://hypernews.slac.stanford.edu/HyperNews/geant4/login.pl)
-
 [Geant4 Training](https://www-zeuthen.desy.de/geant4/g4course2011/day2/1_geometry/index.html)
 
 [Geant4 GPS Sources](http://nngroup.physics.sunysb.edu/captain/reference/master/detSim/dox/detSimGPS.html)
