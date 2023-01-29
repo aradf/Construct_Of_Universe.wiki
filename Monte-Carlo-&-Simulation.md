@@ -27,14 +27,5 @@
 [Fluka's Training](http://www.fluka.org/fluka.php?id=course&sub=program&navig=2&which=demokritos2009)
 
 ------------------------------------------------------------
-
-[LANL Government](https://laws.lanl.gov/vhosts/mcnp.lanl.gov/pdf_files/)
-
-[MIT OCW Training](https://www.youtube.com/playlist?list=PLMuHz_2iOenD7tCTbdU2v9mmLusD_KMbY)
-
 [INTERACTIONS OF IONS WITH MATTER](http://www.srim.org/)
-
-[LANL Simulation](https://wci.llnl.gov/simulation/computer-codes/visit)
-
-[VTK File characteristics](http://homework.uoregon.edu/pub/class/sciprog/vtk.html)
 
