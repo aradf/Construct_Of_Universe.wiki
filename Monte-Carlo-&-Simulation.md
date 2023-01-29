@@ -4,6 +4,8 @@
 
 [Geant4 Org](http://www.geant4.org/geant4/)
 
+[Geant4 training](https://www.youtube.com/watch?v=Lxb4WZyKeCE&list=PLLybgCU6QCGWgzNYOV0SKen9vqg4KXeVL&index=8)
+
 [LXR Code Brower](http://www-geant4.kek.jp/LXR/)
 
 [Doxygen Documentation](http://www-geant4.kek.jp/Reference/)
