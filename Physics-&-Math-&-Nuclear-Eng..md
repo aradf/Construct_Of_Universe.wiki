@@ -1,5 +1,7 @@
 [Introduction to Superposition - MIT](https://www.youtube.com/watch?v=lZ3bPUKo5zc&list=PLUl4u3cNGP61-9PEhRognw5vryrSEVLPr)
 
+[MIT 22.01 Introduction to Nuclear Engineering and Ionizing Radiation](https://www.youtube.com/watch?v=7LyvAVjQUR8&list=PLUl4u3cNGP61FVzAxBP09w2FMQgknTOqu)
+
 [Einstein's General Theory of Relativity](https://www.youtube.com/watch?v=hbmf0bB38h0&list=PLPPSIjDe9T-81p1CjN49_Zi_L4-NQorTp)
 
 [electromagnetic fields](https://www.youtube.com/watch?v=pGdr9WLto4A&list=PL1CE5B4FFFA997E5D)
