@@ -8,8 +8,6 @@
 
 [Geant4 image download Zipped](https://indico.ph.tum.de/event/3955/)
 
-[Re partition image file](https://www.youtube.com/watch?v=LT2Hd4UWmOQ)
-
 --------------------------------------------------------
 
 [Fluka](http://www.fluka.org/fluka.php)
