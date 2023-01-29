@@ -4,10 +4,6 @@
 
 [Geant4 training](https://www.youtube.com/watch?v=Lxb4WZyKeCE&list=PLLybgCU6QCGWgzNYOV0SKen9vqg4KXeVL&index=8)
 
-[LXR Code Brower](http://www-geant4.kek.jp/LXR/)
-
-[Doxygen Documentation](http://www-geant4.kek.jp/Reference/)
-
 [User Forum](http://hypernews.slac.stanford.edu/HyperNews/geant4/cindex)
 
 [Geant4 Support](https://geant4.web.cern.ch/support)
