@@ -16,8 +16,6 @@
 
 [Quantum Mechanics Concepts](https://www.youtube.com/watch?v=pBh7Xqbh5JQ&list=PLXjMbDWXtx8XZcCDg1IP7NajYWW1wYkIM)
 
-[books on quantum mechanics](http://en.bookfi.net/s/?q=quantum+mechanics&t=0) 
-
 [Statistical Mechanics Lectures](https://www.youtube.com/watch?v=D1RzvXDXyqA)
 
 [The Standard Model](https://www.youtube.com/watch?v=d1zaw-KZX1o&list=PL93B3DDC89C085C1C)
