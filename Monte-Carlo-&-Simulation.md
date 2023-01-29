@@ -4,10 +4,6 @@
 
 [Geant4 training](https://www.youtube.com/watch?v=Lxb4WZyKeCE&list=PLLybgCU6QCGWgzNYOV0SKen9vqg4KXeVL&index=8)
 
-[User Forum](http://hypernews.slac.stanford.edu/HyperNews/geant4/cindex)
-
-[Geant4 Support](https://geant4.web.cern.ch/support)
-
 [Geant4 Classes](http://geant4.in2p3.fr/spip.php?rubrique6&lang=en)
 
 [standford slac](http://hypernews.slac.stanford.edu/HyperNews/geant4/login.pl)
