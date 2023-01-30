@@ -26,7 +26,5 @@
 
 [Fluka Examples](http://www.fluka.org/fluka.php?id=examples&mm2=3)
 
-[Fluka's Training](http://www.fluka.org/fluka.php?id=course&sub=program&navig=2&which=demokritos2009)
-
 ------------------------------------------------------------
 
