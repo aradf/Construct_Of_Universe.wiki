@@ -10,9 +10,9 @@
 
 --------------------------------------------------------
 
-[The Stopping and Range of Ions in Matter](http://www.srim.org/)
+[The Stopping and Range of Ions in Matter SIM](http://www.srim.org/)
 
-[SRIM training](https://www.youtube.com/watch?v=YNjQ4i4F4qM)
+[SRIM SIM training](https://www.youtube.com/watch?v=YNjQ4i4F4qM)
 
 --------------------------------------------------------
 
