@@ -12,6 +12,8 @@
 
 [The Stopping and Range of Ions in Matter](http://www.srim.org/)
 
+[SRIM training](https://www.youtube.com/watch?v=YNjQ4i4F4qM)
+
 --------------------------------------------------------
 
 [Fluka](http://www.fluka.org/fluka.php)
