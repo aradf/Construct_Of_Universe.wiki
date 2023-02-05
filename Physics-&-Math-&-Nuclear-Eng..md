@@ -6,7 +6,7 @@
 
 [Nuclear Energy Agency: JANIS](https://www.oecd-nea.org/jcms/pl_39910/janis)
 
-[KAERI Table Nuclear Charts](https://atom.kaeri.re.kr/nuchart/)
+[KAERI Table Nuclear Charts](https://atom.kaeri.re.kr/)
 
 [Einstein's General Theory of Relativity](https://www.youtube.com/watch?v=hbmf0bB38h0&list=PLPPSIjDe9T-81p1CjN49_Zi_L4-NQorTp)
 
