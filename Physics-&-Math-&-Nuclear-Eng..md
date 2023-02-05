@@ -10,8 +10,6 @@
 
 [Fundamental Concepts - fluid mechanics](https://www.youtube.com/watch?v=fa0zHI6nLUo&list=PLbMVogVj5nJTZJHsH6uLCO00I-ffGyBEm)
 
-[Lawrence Krauss and Neil deGrasse Tyson Existence of Nothing!](https://www.youtube.com/watch?v=XYohZRivNhI&list=PLrRQvlxLfzLj_flfwuJGn-iXtxx-xZ8Fv&index=1&feature=iv&src_vid=sbsGYRArH_w&annotation_id=annotation_1709205885) 
-
 [Nuclear Structure Physics](https://www.youtube.com/watch?v=8uUNvOYowTo&list=PLF15670EECA944A13)
 
 [Particle Physics](https://www.youtube.com/watch?v=V7DcOXbVY70&index=10&list=PL93B3DDC89C085C1C)
