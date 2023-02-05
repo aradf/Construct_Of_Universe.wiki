@@ -1,4 +1,4 @@
-[Introduction to Superposition - MIT](https://www.youtube.com/watch?v=lZ3bPUKo5zc&list=PLUl4u3cNGP61-9PEhRognw5vryrSEVLPr)
+[MIT 8.04 Quantum Physics I](https://www.youtube.com/watch?v=lZ3bPUKo5zc&list=PLUl4u3cNGP61-9PEhRognw5vryrSEVLPr)
 
 [MIT 22.01 Introduction to Nuclear Engineering and Ionizing Radiation](https://www.youtube.com/watch?v=7LyvAVjQUR8&list=PLUl4u3cNGP61FVzAxBP09w2FMQgknTOqu)
 
