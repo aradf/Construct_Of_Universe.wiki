@@ -2,11 +2,13 @@
 
 [Geant4 Org](http://www.geant4.org)
 
-[Geant4 training](https://www.youtube.com/watch?v=Lxb4WZyKeCE&list=PLLybgCU6QCGWgzNYOV0SKen9vqg4KXeVL&index=8)
+[Geant4 Training Video](https://www.youtube.com/watch?v=Lxb4WZyKeCE&list=PLLybgCU6QCGWgzNYOV0SKen9vqg4KXeVL&index=8)
 
 [Geant4 GPS Sources](http://nngroup.physics.sunysb.edu/captain/reference/master/detSim/dox/detSimGPS.html)
 
 [Geant4 image download Zipped](https://indico.ph.tum.de/event/3955/)
+
+[Geant4 Training Courses](https://geant4.web.cern.ch/support/training_courses)
 
 --------------------------------------------------------
 
