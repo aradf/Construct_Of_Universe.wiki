@@ -12,6 +12,8 @@
 
 [Geant4 Training Courses](https://geant4.web.cern.ch/support/training_courses)
 
+[CERN ROOT Training Video](https://www.youtube.com/watch?v=KPz-dNjdx40&list=PLLybgCU6QCGWLdDO4ZDaB0kLrO3maeYAe)
+
 --------------------------------------------------------
 
 [The Stopping and Range of Ions in Matter SIM](http://www.srim.org/)
