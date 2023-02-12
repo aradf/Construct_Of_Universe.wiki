@@ -4,8 +4,6 @@
 
 [Geant4 Training Video](https://www.youtube.com/watch?v=Lxb4WZyKeCE&list=PLLybgCU6QCGWgzNYOV0SKen9vqg4KXeVL&index=8)
 
-[Geant4 Mini Training Video](https://www.youtube.com/watch?v=bk7eTGXq_K8&list=PLw3G-vTgPrdBtrdWML8j7dYhylZDSgU1j)
-
 [Geant4 GPS Sources](http://nngroup.physics.sunysb.edu/captain/reference/master/detSim/dox/detSimGPS.html)
 
 [Geant4 image download Zipped](https://indico.ph.tum.de/event/3955/)
