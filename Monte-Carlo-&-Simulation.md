@@ -12,8 +12,6 @@
 
 [CERN ROOT Training Video](https://www.youtube.com/watch?v=KPz-dNjdx40&list=PLLybgCU6QCGWLdDO4ZDaB0kLrO3maeYAe)
 
-[Geant4 App from Scratch](https://www.youtube.com/watch?v=ISOm-7ynAYo&list=PLw3G-vTgPrdD4Y1knA5nFUsZv4pfSVc-i)
-
 [Geant4 Bragg Curve Training](http://geant4.lns.infn.it/pavia2023/introduction/index.html)
 
 --------------------------------------------------------
