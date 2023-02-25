@@ -8,8 +8,6 @@
 
 [Geant4 GPS Sources](http://nngroup.physics.sunysb.edu/captain/reference/master/detSim/dox/detSimGPS.html)
 
-[Geant4 image download Zipped](https://indico.ph.tum.de/event/3955/)
-
 [Geant4 Training Courses](https://geant4.web.cern.ch/collaboration/events.html?past)
 
 [CERN ROOT Training Video](https://www.youtube.com/watch?v=KPz-dNjdx40&list=PLLybgCU6QCGWLdDO4ZDaB0kLrO3maeYAe)
