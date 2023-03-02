@@ -12,7 +12,7 @@
 
 [CERN ROOT Training Video](https://www.youtube.com/watch?v=KPz-dNjdx40&list=PLLybgCU6QCGWLdDO4ZDaB0kLrO3maeYAe)
 
-[Geant4 Bragg Curve Training](http://geant4.lns.infn.it/pavia2023/introduction/index.html)
+[Geant4 Five Day Training + Bragg Curve](http://geant4.lns.infn.it/pavia2023/introduction/index.html)
 
 [Geant4-Tutorial-Application](https://gitlab.cern.ch/azaborow/geant4tutorialapplication)
 
