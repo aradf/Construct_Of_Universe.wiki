@@ -1,3 +1,5 @@
+[Physics for undergrad](https://www.youtube.com/@physicsforundergraduates1484/videos)
+
 [Fermi Theory of Beta Decay](https://www.youtube.com/watch?v=8dYQ3LEddqA&t=362s)
 
 [MIT 8.04 Quantum Physics I](https://www.youtube.com/watch?v=lZ3bPUKo5zc&list=PLUl4u3cNGP61-9PEhRognw5vryrSEVLPr)
