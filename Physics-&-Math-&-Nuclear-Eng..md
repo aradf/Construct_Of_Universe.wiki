@@ -2,6 +2,8 @@
 
 [Fermi Theory of Beta Decay](https://www.youtube.com/watch?v=8dYQ3LEddqA&t=362s)
 
+[Quantum Mechnics](https://www.youtube.com/watch?v=AufmV0P6mA0&list=PLB3CF07ACB3DBC849)
+
 [MIT 8.04 Quantum Physics I-2013](https://www.youtube.com/watch?v=lZ3bPUKo5zc&list=PLUl4u3cNGP61-9PEhRognw5vryrSEVLPr)
 
 [MIT 8.04 Quantum Physics I-2016](https://www.youtube.com/watch?v=jANZxzetPaQ&list=PLUl4u3cNGP60cspQn3N9dYRPiyVWDd80G)
