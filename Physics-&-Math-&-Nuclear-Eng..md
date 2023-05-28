@@ -6,6 +6,9 @@
 
 [MIT 8.04 Quantum Physics I-2016](https://www.youtube.com/watch?v=jANZxzetPaQ&list=PLUl4u3cNGP60cspQn3N9dYRPiyVWDd80G)
 
+
+[MIT 8.06 Quantum Physics III](https://www.youtube.com/watch?v=_OZXEb8FxZQ&list=PLUl4u3cNGP60Zcz8LnCDFI8RPqRhJbb4L)
+
 [MIT 22.01 Introduction to Nuclear Engineering and Ionizing Radiation](https://www.youtube.com/watch?v=7LyvAVjQUR8&list=PLUl4u3cNGP61FVzAxBP09w2FMQgknTOqu)
 
 [Nuclear Spin and Parity based on Nuclear Shell Model](https://www.youtube.com/watch?v=_NNweExzEBI)
