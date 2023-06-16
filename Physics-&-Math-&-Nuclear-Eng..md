@@ -1,3 +1,5 @@
+[Uncertainty Quantification in Nuclear Engineering](https://www.youtube.com/watch?v=cL6FIWItn_E)
+
 [Physics for undergrad](https://www.youtube.com/@physicsforundergraduates1484/videos)
 
 [Fermi Theory of Beta Decay](https://www.youtube.com/watch?v=8dYQ3LEddqA&t=362s)
