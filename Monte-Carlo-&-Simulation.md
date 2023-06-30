@@ -20,7 +20,8 @@
 
 [Geant4-Github](https://gitlab.cern.ch/geant4/geant4/-/tree/master/)
 
-
+--------------------------------------------------------
+[openMC group](https://openmc.discourse.group/)
 
 --------------------------------------------------------
 
