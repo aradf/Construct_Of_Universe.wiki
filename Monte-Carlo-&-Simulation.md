@@ -4,8 +4,6 @@
 
 [CERN ROOT](https://root.cern/)
 
-[Geant4 GPS Example](http://hurel.hanyang.ac.kr/Geant4/Geant4_GPS/reat.space.qinetiq.com/gps/examples/examples.html)
-
 [Geant4 Mustafa-Schmidt Youtube](https://www.youtube.com/watch?v=Lxb4WZyKeCE&list=PLLybgCU6QCGWgzNYOV0SKen9vqg4KXeVL&index=8)
 
 [Geant4 GPS Sources](http://nngroup.physics.sunysb.edu/captain/reference/master/detSim/dox/detSimGPS.html)
