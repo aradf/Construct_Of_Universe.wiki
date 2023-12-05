@@ -20,6 +20,8 @@
 
 [Geant4-Github](https://gitlab.cern.ch/geant4/geant4/-/tree/master/)
 
+[Geant4-Online_Training Indico-Cern](https://indico.cern.ch/event/1242882/timetable/#20230327)
+
 --------------------------------------------------------
 [openMC group](https://openmc.discourse.group/)
 
