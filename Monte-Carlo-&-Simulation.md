@@ -20,6 +20,8 @@
 
 [Geant4-Online_Training Indico-Cern](https://indico.cern.ch/event/1242882/timetable/#20230327)
 
+[Geant4 Indico First Step Training](https://indico.cern.ch/event/1242882/timetable/#20230331)
+
 --------------------------------------------------------
 [openMC group](https://openmc.discourse.group/)
 
