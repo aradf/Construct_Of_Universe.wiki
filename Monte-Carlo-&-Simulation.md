@@ -31,13 +31,5 @@
 
 [Fluka - Orginal](http://www.fluka.eu)
 
-[Fluka Manual](http://www.fluka.org/fluka.php?id=man_onl&sub=9)
-
-[Fluka Installation](http://www.fluka.org/fluka.php?id=ins_run)
-
-[Fluka Lectures in PDF](http://www.fluka.org/content/course/NEA/lectures/)
-
-[Fluka Examples](http://www.fluka.org/fluka.php?id=examples&mm2=3)
-
 ------------------------------------------------------------
 
