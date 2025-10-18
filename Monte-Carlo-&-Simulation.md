@@ -27,12 +27,6 @@
 
 --------------------------------------------------------
 
-[The Stopping and Range of Ions in Matter SIM](http://www.srim.org/)
-
-[SRIM SIM training](https://www.youtube.com/watch?v=YNjQ4i4F4qM)
-
---------------------------------------------------------
-
 [Fluka - Cern](https://fluka.cern/about?check_logged_in=1)
 
 [Fluka - Orginal](http://www.fluka.eu)
