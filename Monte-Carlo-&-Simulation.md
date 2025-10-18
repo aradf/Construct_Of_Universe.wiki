@@ -1,6 +1,6 @@
 [Computational Physics](https://www.youtube.com/watch?v=MPndYWOs43Y&list=PLAOZch2HHHpWyLHySb80Qvf0thrVs5FSY&index=1)
 
-[Geant4 Org](http://www.geant4.org)
+[Geant4 ](http://www.geant4.org)
 
 [CERN ROOT](https://root.cern/)
 
@@ -35,7 +35,7 @@
 
 [Fluka - Cern](https://fluka.cern/about?check_logged_in=1)
 
-[Fluka - Org](http://www.fluka.org)
+[Fluka - Orginal](http://www.fluka.edu)
 
 [Fluka Manual](http://www.fluka.org/fluka.php?id=man_onl&sub=9)
 
