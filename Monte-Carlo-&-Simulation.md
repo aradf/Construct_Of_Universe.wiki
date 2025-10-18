@@ -33,9 +33,7 @@
 
 --------------------------------------------------------
 
-[Fluka](http://www.fluka.org/fluka.php)
-
-[Fluka Training Classes](http://www.fluka.org/fluka.php?id=course&sub=program&navig=2&which=heidelberg2011)
+[Fluka](https://fluka.cern/about?check_logged_in=1)
 
 [Fluka Manual](http://www.fluka.org/fluka.php?id=man_onl&sub=9)
 
