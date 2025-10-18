@@ -35,7 +35,7 @@
 
 [Fluka - Cern](https://fluka.cern/about?check_logged_in=1)
 
-[Fluka - Orginal](http://www.fluka.edu)
+[Fluka - Orginal](http://www.fluka.eu)
 
 [Fluka Manual](http://www.fluka.org/fluka.php?id=man_onl&sub=9)
 
