@@ -33,7 +33,9 @@
 
 --------------------------------------------------------
 
-[Fluka](https://fluka.cern/about?check_logged_in=1)
+[Fluka - Cern](https://fluka.cern/about?check_logged_in=1)
+
+[Fluka - Org](http://www.fluka.org)
 
 [Fluka Manual](http://www.fluka.org/fluka.php?id=man_onl&sub=9)
 
