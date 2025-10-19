@@ -8,19 +8,13 @@
 
 [Geant4 GPS Sources](http://nngroup.physics.sunysb.edu/captain/reference/master/detSim/dox/detSimGPS.html)
 
-[Geant4 Training Courses](https://geant4.web.cern.ch/collaboration/events.html?past)
-
 [CERN ROOT Training Video](https://www.youtube.com/watch?v=KPz-dNjdx40&list=PLLybgCU6QCGWLdDO4ZDaB0kLrO3maeYAe)
 
 [Geant4 Five Day Training + Bragg Curve](http://geant4.lns.infn.it/pavia2023/introduction/index.html)
 
 [Geant4-Tutorial-Application](https://gitlab.cern.ch/azaborow/geant4tutorialapplication)
 
-[Geant4-Github](https://gitlab.cern.ch/geant4/geant4/-/tree/master/)
-
 [Geant4-Online_Training Indico-Cern](https://indico.cern.ch/event/1242882/timetable/#20230327)
-
-[Geant4 Indico-Cern Git Hub](https://github.com/mnovak42/Geant4-Beginner-Course)
 
 --------------------------------------------------------
 [openMC group](https://openmc.discourse.group/)
