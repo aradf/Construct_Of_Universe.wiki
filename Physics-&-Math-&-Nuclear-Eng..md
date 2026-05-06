@@ -1,6 +1,6 @@
 [Uncertainty Quantification in Nuclear Engineering](https://www.youtube.com/watch?v=cL6FIWItn_E)
 
-[Basic QM](https://www.maths.dur.ac.uk/users/kasper.peeters/mathphys/momentum.html#momentum-and-plancks-constant)
+[Why Quantum Mechanics](https://www.maths.dur.ac.uk/users/kasper.peeters/mathphys/momentum.html#momentum-and-plancks-constant)
 
 [Fermi Theory of Beta Decay](https://www.youtube.com/watch?v=8dYQ3LEddqA&t=362s)
 
